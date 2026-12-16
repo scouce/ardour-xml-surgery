@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.ardour
+*.ardour.pre-*
+*.bak
+!examples/minimal_session.xml
+.venv/
+venv/
+examples/minimal_session.xml
